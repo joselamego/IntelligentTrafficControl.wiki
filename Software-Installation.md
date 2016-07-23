@@ -1,0 +1,2 @@
+##Intel Edison Board
+The current code is implemented on an Intel Edison Board running a Yocto distribution with Python, OpenCV and Mraa libraries pre-installed. The semaphore control code is manually copied to the board's SDcard.
