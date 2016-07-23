@@ -1,4 +1,4 @@
-#Welcome to the Intelligent Traffic Control wiki! 
+##Welcome to the Intelligent Traffic Control wiki! 
 
 This project consists in a traffic signal or semaphore, controlled by an Intel Edison board through a set of electro-mechanical relays that allow the use of 12 Volt lights. The Intel Edison board runs a customized Poky Linux distribution created with Yocto Project tools that includes the Open Source libraries MRAA and OpenCV to control the board's GPIOs and to process video, respectively, and the Python programming language to run a single application that captures video from two USB cameras, detects motion objects in the visual area and computes the corresponding signal change routines, accordingly to the programmed logic for the traffic conditions. The light changes are commanded through GPIOs and processed video is then transmitted via WiFi through a local web server also generated and controlled by the main application.
 
