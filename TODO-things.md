@@ -1,4 +1,4 @@
-#TODO things
+#These are improvements waiting to be developed!
 This project was conceived from the beginning to serve as basis for further development of functions and improvements, build one of top of the other. In this page are listed some of the possible next works.
 
 ##Identify Regions of Interest (ROI)
