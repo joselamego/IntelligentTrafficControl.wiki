@@ -12,3 +12,6 @@ The implementation of an object or shape recognition algorithm will allow to dif
 
 ##Automatic hardware detection
 Automatically detecting the hardware used will allow to include GPIO configuration for several platforms, using the same base code. For example, current code can be used as it is either on MinnowBoard Max, Intel Edison and on Intel Galileo boards, if GPIOs are properly configured for each board.
+
+##Multiple Node Synchronization
+Establishing communication with other Intelligent traffic Control devices will allow to synchronize light changes along a road and transmit information, even for remote devices.
